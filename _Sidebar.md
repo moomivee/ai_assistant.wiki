@@ -12,4 +12,3 @@
 - [09. API и Docker](09-API-and-Docker.md)
 - [10. Проверки и ошибки](10-Testing-and-Troubleshooting.md)
 - [11. Архитектурные решения](11-Decisions-and-Worklog.md)
-- [12. Документация и GitHub](12-Documentation-and-GitHub.md)
